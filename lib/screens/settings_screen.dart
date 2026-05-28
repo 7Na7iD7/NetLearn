@@ -280,7 +280,7 @@ class SettingsScreen extends StatelessWidget {
           ),
           const SizedBox(height: 6),
           Text(
-            'نسخه ۱.۰.۰',
+            'نسخه 1.0.0',
             style: GoogleFonts.vazirmatn(
               fontSize: 13,
               color:
@@ -290,7 +290,7 @@ class SettingsScreen extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            'اپلیکیشن آموزش شبکه‌های کامپیوتری\nطراحی‌شده برای یادگیری اصولی و ساختارمند',
+            'Niki Farzami \n Navid Afzali',
             textAlign: TextAlign.center,
             textDirection: TextDirection.rtl,
             style: GoogleFonts.vazirmatn(

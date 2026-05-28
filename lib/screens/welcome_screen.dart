@@ -9,7 +9,6 @@ class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
 
   Future<void> _goToMain(BuildContext context) async {
-    // ذخیره اینکه welcome screen دیده شده
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('has_seen_welcome', true);
 

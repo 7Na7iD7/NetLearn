@@ -29,7 +29,6 @@ void main() async {
   final provider = AppProvider(storage);
   provider.init();
 
-  // بررسی اینکه آیا اولین بار باز شدن اپ است
   final prefs = await SharedPreferences.getInstance();
   final bool hasSeenWelcome = prefs.getBool('has_seen_welcome') ?? false;
 
